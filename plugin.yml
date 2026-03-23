@@ -1,0 +1,27 @@
+name: TemplateLocker
+version: 1.0
+main: org.ago106.templatelocker.TemplateLocker
+api-version: '1.21'
+author: ago106 x shmegh1
+description: Protect smithing templates from being used or duplicated
+
+commands:
+  lock:
+    description: Lock a smithing template
+    usage: /lock
+    permission: templatelocker.lock
+  unlock:
+    description: Unlock a smithing template
+    usage: /unlock
+    permission: templatelocker.unlock
+
+permissions:
+  templatelocker.lock:
+    description: Allows locking smithing templates
+    default: true
+  templatelocker.unlock:
+    description: Allows unlocking smithing templates
+    default: true
+  templatelocker.admin:
+    description: Administrative access for template locker
+    default: op
